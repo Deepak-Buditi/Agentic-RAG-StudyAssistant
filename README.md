@@ -1,4 +1,4 @@
-# Agentic RAG Tutor
+# Agentic RAG Assistant 
 
 Agentic RAG Tutor is a Streamlit study app for learning from uploaded
 documents. Its main tutoring workflow is Quiz Mode: the app retrieves source
