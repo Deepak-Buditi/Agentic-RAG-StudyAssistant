@@ -10,7 +10,7 @@ mode, it extracts text, chunks it, stores embeddings in ChromaDB, retrieves
 relevant chunks, evaluates whether the evidence is strong enough, and answers
 with citations.
 
-The project is intentionally beginner-friendly and built in milestones, so each
+The project is beginner-friendly and built in milestones, so each
 part of the RAG pipeline is easy to inspect.
 
 ## Is This Agentic?
